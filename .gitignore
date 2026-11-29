@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+server.AppDir/
+*.tar.gz
+*.partial
+release-provenance.json
+data/
+tmp/
+backups/
+private/
+*.zip
+*.log
+container-inspect*.json
+__pycache__/
+*.pyc
